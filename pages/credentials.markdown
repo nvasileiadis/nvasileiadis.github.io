@@ -4,7 +4,7 @@ title: Credentials - Nikos Vasileiadis | Clients & Community
 nav_title: Credentials
 permalink: /credentials/
 heading_anchors: true
-description: "Evidence appendix for Nikos Vasileiadis - Software Engineering Leader with 20+ years in technology, 9 years in leadership, 4 line-managing engineers. Based in Leeds, UK. Notable brands across FTSE 250, global retail, and regulated financial services; community leadership, mentoring outcomes, and talks - backed by 49 certificates and 62 completed courses across AI, leadership, finance, UX, analytics, and technology."
+description: "Evidence appendix for Nikos Vasileiadis - Software Engineering Leader with 20+ years in technology, 9 years in leadership, 4 line-managing engineers. Based in Leeds, UK. Notable brands across FTSE 250, global retail, and regulated financial services; community leadership, mentoring outcomes, and talks - backed by 50 certificates and 62 completed courses across AI, leadership, finance, UX, analytics, and technology."
 ---
 
 _This page is an evidence appendix for those who want to go deeper. For a complete summary of my professional experience, see my [CV](/cv/). Here, scope and outcomes come first - brands, projects, and community leadership - then the credentials that verify the craft behind them._
@@ -264,9 +264,10 @@ _Applied, not just studied - since mid-2026 I've been leading my team's adoption
 - **AI Leader: Generative AI & Agentic AI for Leaders & Founders** · [Udemy](https://www.udemy.com/certificate/UC-30b444af-cf5d-47ba-b721-dba86062e4aa/), Mar 2026
 - **How to Design Experiences for AI** · [IxDF Master Class](https://ixdf.org/members/nikolaos-vasileiadis/certificate/masterclass/mcc_b9ef0a7c3de24d6495b8d0f23fe974a8), Jun 2022
 
-### Leadership & Management (12)
+### Leadership & Management (13)
 {: #leadership-management}
 
+- **Platform as a Product** · [Team Topologies Academy](https://academy.teamtopologies.com/certificates/zedtn5knz1), Dec 2026
 - **Team Topologies Distilled** · [Team Topologies Academy](https://academy.corp.teamtopologies.com/certificates/2zliafscx5), Oct 2023 - _Applied to identify platform team anti-patterns, redesign team interaction modes, and propose organisational structures aligned with cognitive load theory._
 - **Mental Health First Aid (MHFA) Champion** · [MHFA England](/assets/images/credentials/mhfa-england-champion.pdf), Feb 2023
 - **COVID-19: Psychological First Aid** · [UK Health Security Agency](https://www.futurelearn.com/certificates/3eldrps), Dec 2022
