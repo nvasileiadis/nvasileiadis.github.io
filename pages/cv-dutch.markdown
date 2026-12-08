@@ -52,7 +52,7 @@ Based in Leeds, UK. Greek (EU) citizen - full right to work in the Netherlands a
 - **Technical direction** - Architecture review, daily PR reviews, and direct implementation alongside people management; React, TypeScript, GraphQL, Contentful, and Kubernetes.
 - **Platform & infrastructure** - Running critical platform services with clear SLAs and operational discipline for <span class="stat">15+</span> dependent engineering teams.
 - **Design systems** - From co-creating an open-source design system (Pulsar) to leading enterprise-wide adoption across <span class="stat">20 teams</span>.
-- **Commercial awareness** - a six-figure vendor portfolio across six platform services, CapEx/OpEx planning, and vendor evaluation; commercial literacy from sitting with compliance, marketing, data, and IT.
+- **Commercial awareness** - a six-figure vendor portfolio across six platform services, CapEx/OpEx planning, and vendor evaluation; turning engineering work into evidence for external advisers and regulatory submissions; commercial literacy from sitting with compliance, marketing, data, and IT.
 
 <h2 class="icon-clock">Experience</h2>
 

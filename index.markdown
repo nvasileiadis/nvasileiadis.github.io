@@ -71,7 +71,7 @@ I'm undertaking the [Oxford Emerging Leaders Programme (Blended)](https://www.sb
 </div>
 
 <div class="leadership-card" markdown="1">
-**Product & Commercial Judgment**: I connect platform investment to the people who use it and the business it supports. For CMSv3, that meant fewer components, feedback from content editors, and less friction in their daily work; we observed fewer support requests after launch. I also manage a **six-figure vendor portfolio**, contribute to CapEx/OpEx planning, and evaluate vendors against technical, user, and commercial needs.
+**Product & Commercial Judgment**: I connect platform investment to the people who use it and the business it supports. For CMSv3, that meant fewer components, feedback from content editors, and less friction in their daily work; we observed fewer support requests after launch. I also manage a **six-figure vendor portfolio**, have fed engineering cost data into CapEx/OpEx reporting, and evaluate vendors against technical, user, and commercial needs.
 </div>
 
 ---

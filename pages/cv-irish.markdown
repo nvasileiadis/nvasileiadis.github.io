@@ -53,7 +53,7 @@ Greek (EU) citizen - full right to work in Ireland and across the EU. Based in L
 - **Technical direction** - reviewing architecture and PRs, challenging assumptions, and implementing software alongside people management; React, TypeScript, GraphQL, Contentful, and Kubernetes.
 - **Platform operations** - keeping critical services running and stakeholders supported across <span class="stat">15+</span> engineering teams.
 - **Design systems** - from co-building an open-source design system to leading enterprise-wide adoption across <span class="stat">20 teams</span>.
-- **Commercial sense** - a six-figure vendor portfolio across six platform services, CapEx/OpEx planning, vendor evaluation, and commercial literacy from sitting with compliance, marketing, data, and IT.
+- **Commercial sense** - a six-figure vendor portfolio across six platform services, CapEx/OpEx planning, vendor evaluation, turning engineering work into evidence for external advisers and regulatory submissions, and commercial literacy from sitting with compliance, marketing, data, and IT.
 - **Documentation** - I inherited undocumented systems and built a culture of writing things down. Over <span class="stat">100 articles</span> and counting.
 
 <h2 class="icon-clock">Experience</h2>

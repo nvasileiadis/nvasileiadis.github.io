@@ -52,7 +52,7 @@ Software Engineering Leader with <span class="stat">20+ years</span> in technolo
 - **Technical Direction & Platform Engineering** - architecture and PR reviews, implementation, and services supporting <span class="stat">15+</span> teams; React, TypeScript, GraphQL, Contentful, and Kubernetes.
 - **Product & User Experience** - field research and accessibility at Jadu; simpler content models and editor workflows at Utility Warehouse.
 - **Design Systems Leadership** - end-to-end, from open-source implementation (Pulsar at Jadu) to leading a dedicated Design Systems team at scale.
-- **Commercial Engineering & Business Acumen** - six-figure vendor portfolio, CapEx/OpEx planning, and vendor ROI evaluation; working across compliance, marketing, data, and IT.
+- **Commercial Engineering & Business Acumen** - six-figure vendor portfolio, CapEx/OpEx planning, and vendor ROI evaluation; turning engineering work into evidence for external advisers and regulatory submissions; working across compliance, marketing, data, and IT.
 - **Regulated Industry Experience** - financial services (Leeds Building Society), multi-service utilities including energy (Utility Warehouse), and public sector technology (Jadu / Local Authorities); compliance-driven environments where reliability has regulatory consequences.
 
 </div>
