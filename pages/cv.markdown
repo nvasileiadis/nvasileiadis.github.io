@@ -1,6 +1,6 @@
 ---
 layout: page
-title: CV - Nikos Vasileiadis | Software Engineering Leader | Leeds, UK
+title: CV - Nikos Vasileiadis - Engineering Manager, Leeds UK
 nav_title: CV
 permalink: /cv/
 description: "CV of Nikos Vasileiadis - engineering leader combining technical depth, people development, and organisational judgment. 20+ years in technology, 9 in leadership, and 4 in direct line management. Leading platform services at Utility Warehouse. Based in Leeds, UK; open to UK roles and remote work with Dutch or Irish organisations."
@@ -22,7 +22,7 @@ hide_title: true
 
 # Nikos Vasileiadis
 
-**Software Engineering Leader** · Leeds, United Kingdom · British Citizen  
+**Engineering Manager** · Leeds, United Kingdom · British Citizen  
 [vasileiadis.nikos@gmail.com](mailto:vasileiadis.nikos@gmail.com) · [linkedin.com/in/nvasileiadis](https://www.linkedin.com/in/nvasileiadis) · [nvasileiadis.github.io](https://nvasileiadis.github.io)<span class="pdf-only"> · 07729 021 996</span>
 
 <div class="no-pdf cv-download-bar">
@@ -41,7 +41,7 @@ hide_title: true
 
 <h2 class="icon-user">Professional Summary</h2>
 
-Software Engineering Leader with <span class="stat">20+ years</span> in technology and <span class="stat">9 years</span> in leadership - <span class="stat">4</span> line-managing engineers - across financial services, utilities, retail, and public sector technology. I combine architecture review and implementation with people development, planning, and stakeholder work. I give engineers ownership while challenging assumptions and connecting decisions to user and business needs. Built teams and documentation cultures from zero, and led platform modernisation alongside a company-wide rebrand.
+Engineering leader with <span class="stat">20+ years</span> in technology and <span class="stat">9 years</span> in leadership - <span class="stat">4</span> line-managing engineers - across financial services, utilities, retail, and public sector technology. I combine architecture review and implementation with people development, planning, and stakeholder work. I give engineers ownership while challenging assumptions and connecting decisions to user and business needs. Built teams and documentation cultures from zero, and led platform modernisation alongside a company-wide rebrand.
 
 <h2 class="icon-grid">Core Competencies</h2>
 

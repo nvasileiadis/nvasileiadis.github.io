@@ -1,9 +1,9 @@
 ---
 layout: page
-title: CV - Nikos Vasileiadis | Software Engineering Manager | Open to Dutch Remote Roles
+title: CV - Nikos Vasileiadis - Engineering Manager - Open to Dutch Remote Roles
 nav_title: CV (Dutch)
 permalink: /cv-dutch/
-description: "CV of Nikos Vasileiadis - Software Engineering Manager with 20+ years in technology. Based in Leeds, UK. Open to remote roles with Dutch organisations. Combining technical depth, people development, and organisational judgment. Engineering Manager at Utility Warehouse (FTSE 250)."
+description: "CV of Nikos Vasileiadis - Engineering Manager with 20+ years in technology. Based in Leeds, UK. Open to remote roles with Dutch organisations. Combining technical depth, people development, and organisational judgment. Engineering Manager at Utility Warehouse (FTSE 250)."
 pdf_options:
   format: a4
   margin: 13mm 15mm
@@ -22,7 +22,7 @@ hide_title: true
 
 # Nikos Vasileiadis
 
-**Software Engineering Manager** · Leeds, UK (GMT/BST - 1 hour behind CET) · British & Greek (EU) Citizen  
+**Engineering Manager** · Leeds, UK (GMT/BST - 1 hour behind CET) · British & Greek (EU) Citizen  
 [vasileiadis.nikos@gmail.com](mailto:vasileiadis.nikos@gmail.com) · [linkedin.com/in/nvasileiadis](https://www.linkedin.com/in/nvasileiadis) · [nvasileiadis.github.io](https://nvasileiadis.github.io)<span class="pdf-only"> · +44 7729 021 996</span>
 
 <div class="no-pdf cv-download-bar">

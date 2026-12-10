@@ -55,7 +55,7 @@ tx = 540
 y = 190
 draw.text((tx, y), "Nikos Vasileiadis", font=f_name, fill=TEXT)
 y += 100
-draw.text((tx, y), "Software Engineering Leader", font=f_role, fill=BRAND)
+draw.text((tx, y), "Engineering Manager", font=f_role, fill=BRAND)
 y += 78
 # Gold accent rule, echoing the site's pull-quote / divider treatment
 draw.rectangle([tx + 2, y, tx + 82, y + 6], fill=ACCENT)
