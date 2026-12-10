@@ -49,7 +49,7 @@ I've been mentoring engineers since before it was part of any job title - from t
 ## Currently
 {: .icon-briefcase}
 
-**Software Engineering Manager at Utility Warehouse** (FTSE 250) - Leading a specialist team responsible for six platform services serving <span class="stat">15+</span> engineering teams and <span class="stat">8</span> content teams.
+**Engineering Manager at Utility Warehouse** (FTSE 250) - Leading a specialist team responsible for six platform services serving <span class="stat">15+</span> engineering teams and <span class="stat">8</span> content teams.
 
 Led the engineering delivery of UW's main website rebrand alongside the transition from CMSv2 to CMSv3 (Oct 2025 - Apr 2026). Working with two engineers and additional temporary support, combined platform modernisation, simpler content components, and content migration with a coordinated launch across a <span class="stat">522-page</span> estate. Guided technical decisions, negotiated scope and capacity, contributed redesigned components, and coordinated stakeholders through launch. [Read how we delivered it →](/leadership/2026/11/11/beyond-the-rebrand-leading-the-cmsv3-migration.html)
 

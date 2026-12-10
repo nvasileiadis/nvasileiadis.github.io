@@ -61,7 +61,7 @@ Engineering leader with <span class="stat">20+ years</span> in technology and <s
 
 <div class="career-timeline" markdown="1">
 
-### Software Engineering Manager
+### Engineering Manager
 
 **Utility Warehouse** (Telecom Plus PLC · FTSE 250 - multi-service provider of energy, broadband, mobile & insurance)  
 Jul 2023 - Present · United Kingdom · Remote

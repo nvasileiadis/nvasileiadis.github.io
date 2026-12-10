@@ -56,7 +56,7 @@ Based in Leeds, UK. Greek (EU) citizen - full right to work in the Netherlands a
 
 <h2 class="icon-clock">Experience</h2>
 
-### Software Engineering Manager
+### Engineering Manager
 
 **Utility Warehouse** (Telecom Plus PLC · FTSE 250 - multi-service provider of energy, broadband, mobile & insurance)  
 Jul 2023 - Present · United Kingdom · Remote
