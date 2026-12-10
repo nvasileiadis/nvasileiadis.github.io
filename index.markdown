@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Nikos Vasileiadis - Software Engineering Leader | UK
-nav_title: Nikos Vasileiadis - Software Engineering Leader
+title: Nikos Vasileiadis - Engineering Manager, Leeds UK
+nav_title: Nikos Vasileiadis - Engineering Manager
 permalink: /
 description: "Engineering leader combining technical depth, people development, and organisational judgment. 20+ years in technology, leading platforms at Utility Warehouse. Based in Leeds, UK. Open to Senior Engineering Manager and Head of Engineering roles - UK, and remote with Dutch or Irish organisations."
 hide_title: true
@@ -16,7 +16,7 @@ hide_title: true
 
 # Nikos Vasileiadis
 
-**Software Engineering Leader** · Technology, People & Organisations
+**Engineering Manager** · Technology, People & Organisations
 {: .hero-subtitle}
 
 </header>
