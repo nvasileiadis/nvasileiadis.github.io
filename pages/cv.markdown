@@ -167,7 +167,7 @@ Undergraduate studies in Informatics Engineering, 2007-2012 (degree not complete
 <h2 class="icon-shield">Professional Credentials</h2>
 
 **AI Leader: Generative AI & Agentic AI for Leaders & Founders** · Udemy, Mar 2026  
-**Team Topologies Distilled · Platform as a Product · Independent Value Streams with Domain-Driven Design** · Team Topologies Academy, 2023 & 2026  
+**Team Topologies Distilled · Platform as a Product · Independent Value Streams with Domain-Driven Design · Effective Enabling Teams** · Team Topologies Academy, 2023 & 2026  
 **Mental Health First Aid Champion** · MHFA England & UK Health Security Agency, 2022-2023  
 **Professional Scrum Product Owner I (PSPO I)** · Scrum.org, Aug 2021  
 **Professional Scrum Master I (PSM I)** · Scrum.org, Jun 2019
