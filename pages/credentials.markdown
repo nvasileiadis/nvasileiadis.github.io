@@ -4,7 +4,7 @@ title: Credentials - Nikos Vasileiadis | Clients & Community
 nav_title: Credentials
 permalink: /credentials/
 heading_anchors: true
-description: "Evidence appendix for Nikos Vasileiadis - Engineering Manager with 20+ years in technology, 9 years in leadership, 4 line-managing engineers. Based in Leeds, UK. Notable brands across FTSE 250, global retail, and regulated financial services; community leadership, mentoring outcomes, and talks - backed by 52 certificates and 62 completed courses across AI, leadership, finance, UX, analytics, and technology."
+description: "Evidence appendix for Nikos Vasileiadis - Engineering Manager with 20+ years in technology, 9 years in leadership, 4 line-managing engineers. Based in Leeds, UK. Notable brands across FTSE 250, global retail, and regulated financial services; community leadership, mentoring outcomes, and talks - backed by 53 certificates and 62 completed courses across AI, leadership, finance, UX, analytics, and technology."
 ---
 
 _This page is an evidence appendix for those who want to go deeper. For a complete summary of my professional experience, see my [CV](/cv/). Here, scope and outcomes come first - brands, projects, and community leadership - then the credentials that verify the craft behind them._
@@ -264,9 +264,10 @@ _Applied, not just studied - since mid-2026 I've been leading my team's adoption
 - **AI Leader: Generative AI & Agentic AI for Leaders & Founders** · [Udemy](https://www.udemy.com/certificate/UC-30b444af-cf5d-47ba-b721-dba86062e4aa/), Mar 2026
 - **How to Design Experiences for AI** · [IxDF Master Class](https://ixdf.org/members/nikolaos-vasileiadis/certificate/masterclass/mcc_b9ef0a7c3de24d6495b8d0f23fe974a8), Jun 2022
 
-### Leadership & Management (15)
+### Leadership & Management (16)
 {: #leadership-management}
 
+- **Team Topologies for Managers** · [Team Topologies Academy](https://academy.teamtopologies.com/certificates/swlgzz4tsv), Dec 2026
 - **Effective Enabling Teams** · [Team Topologies Academy](https://academy.teamtopologies.com/certificates/e4qn0w0eoy), Dec 2026
 - **Independent Value Streams with Domain-Driven Design** · [Team Topologies Academy](https://academy.teamtopologies.com/certificates/n3e0qaqjwy), Dec 2026
 - **Platform as a Product** · [Team Topologies Academy](https://academy.teamtopologies.com/certificates/zedtn5knz1), Dec 2026
