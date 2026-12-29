@@ -21,6 +21,8 @@ The name matters, because it changed how the team felt about the work.
 
 That reframe did two things. It made the discovery work motivating instead of demoralising. And it produced *better* documentation, because engineers writing as archaeologists record **why** things are the way they are - the traps, the load-bearing hacks, the "this looks wrong but don't touch it, here's what happens if you do" - rather than just cataloguing what exists.
 
+The metaphor isn't ours alone. Andy Hunt and Dave Thomas wrote about [software archaeology](https://cmu-17313q.github.io/readings/mar_02_archeology.pdf) back in 2002. What follows is how we turned it into a team habit.
+
 ## The method
 
 Archaeology, as we practised it, is a discovery loop with a writing obligation attached. The rules:
