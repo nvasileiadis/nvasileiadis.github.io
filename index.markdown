@@ -87,11 +87,6 @@ I'm undertaking the [Oxford Emerging Leaders Programme (Blended)](https://www.sb
     <span>Professional experience and leadership background</span>
     <span class="explore-arrow">→</span>
   </a>
-  <a class="explore-card" href="/blog/">
-    <strong>Writing</strong>
-    <span>Engineering decisions, team development, and organisational tradeoffs</span>
-    <span class="explore-arrow">→</span>
-  </a>
   <a class="explore-card" href="/credentials/">
     <strong>Credentials</strong>
     <span>Credentials, community contributions, and career journey</span>
@@ -100,6 +95,11 @@ I'm undertaking the [Oxford Emerging Leaders Programme (Blended)](https://www.sb
   <a class="explore-card" href="/mentoring/">
     <strong>Mentoring</strong>
     <span>Free peer-learning mentoring for current and future engineering managers</span>
+    <span class="explore-arrow">→</span>
+  </a>
+  <a class="explore-card" href="/blog/">
+    <strong>Writing</strong>
+    <span>Engineering decisions, team development, and organisational tradeoffs</span>
     <span class="explore-arrow">→</span>
   </a>
   <a class="explore-card explore-card--future" href="mailto:vasileiadis.nikos@gmail.com?subject=Consulting%20interest" data-umami-event="consulting-interest">
