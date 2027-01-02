@@ -3,7 +3,7 @@ layout: page
 title: CV - Nikos Vasileiadis - Engineering Manager, Leeds UK
 nav_title: CV
 permalink: /cv/
-description: "CV of Nikos Vasileiadis - engineering leader combining technical depth, people development, and organisational judgment. 20+ years in technology, 9 in leadership, and 4 in direct line management. Leading platform services at Utility Warehouse. Based in Leeds, UK; open to UK roles and remote work with Dutch or Irish organisations."
+description: "CV of Nikos Vasileiadis - engineering leader combining technical depth, people development, and organisational judgment. 22 years in technology, 10 in leadership, and 5 in direct line management. Leading platform services at Utility Warehouse. Based in Leeds, UK; open to UK roles and remote work with Dutch or Irish organisations."
 pdf_options:
   format: a4
   margin: 13mm 15mm
@@ -41,7 +41,7 @@ hide_title: true
 
 <h2 class="icon-user">Professional Summary</h2>
 
-Engineering leader with <span class="stat">20+ years</span> in technology and <span class="stat">9 years</span> in leadership - <span class="stat">4</span> line-managing engineers - across financial services, utilities, retail, and public sector technology. I combine architecture review and implementation with people development, planning, and stakeholder work. I give engineers ownership while challenging assumptions and connecting decisions to user and business needs. Built teams and documentation cultures from zero, and led platform modernisation alongside a company-wide rebrand.
+Engineering leader with <span class="stat">22 years</span> in technology and <span class="stat">10 years</span> in leadership - <span class="stat">5</span> line-managing engineers - across financial services, utilities, retail, and public sector technology. I combine architecture review and implementation with people development, planning, and stakeholder work. I give engineers ownership while challenging assumptions and connecting decisions to user and business needs. Built teams and documentation cultures from zero, and led platform modernisation alongside a company-wide rebrand.
 
 <h2 class="icon-grid">Core Competencies</h2>
 

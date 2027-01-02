@@ -4,7 +4,7 @@ title: Credentials - Nikos Vasileiadis | Clients & Community
 nav_title: Credentials
 permalink: /credentials/
 heading_anchors: true
-description: "Evidence appendix for Nikos Vasileiadis - Engineering Manager with 20+ years in technology, 9 years in leadership, 4 line-managing engineers. Based in Leeds, UK. Notable brands across FTSE 250, global retail, and regulated financial services; community leadership, mentoring outcomes, and talks - backed by 53 certificates and 62 completed courses across AI, leadership, finance, UX, analytics, and technology."
+description: "Evidence appendix for Nikos Vasileiadis - Engineering Manager with 20+ years in technology, 10 years in leadership, 5 line-managing engineers. Based in Leeds, UK. Notable brands across FTSE 250, global retail, and regulated financial services; community leadership, mentoring outcomes, and talks - backed by 53 certificates and 62 completed courses across AI, leadership, finance, UX, analytics, and technology."
 ---
 
 _This page is an evidence appendix for those who want to go deeper. For a complete summary of my professional experience, see my [CV](/cv/). Here, scope and outcomes come first - brands, projects, and community leadership - then the credentials that verify the craft behind them._
@@ -12,8 +12,8 @@ _This page is an evidence appendix for those who want to go deeper. For a comple
 <!-- markdownlint-disable MD033 -->
 <div class="metrics-grid">
   <div class="metric-card">
-    <span class="metric-number">9</span>
-    <span class="metric-label">Years Leading<br><small style="font-size: 0.8em; opacity: 0.8;">4 line-managing<br>20+ years in technology</small></span>
+    <span class="metric-number">10</span>
+    <span class="metric-label">Years Leading<br><small style="font-size: 0.8em; opacity: 0.8;">5 line-managing<br>22 years in technology</small></span>
   </div>
   <div class="metric-card">
     <span class="metric-number">21</span>
@@ -53,12 +53,12 @@ The promotion to Engineering Manager formalised responsibilities I'd already tak
 
 | Leadership layer | Since | Years | Evidence                                                                                                                                                                                        |
 | ---------------- | ----- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Community**    | 2008  | 18    | Founded the Serres Linux Users Group · FOSSCOMM 2012, a 350-person national conference · UNESCO e-culture · GDG Leeds revival                                                                   |
-| **Delivery**     | 2017  | 9     | Scrum Master at Jadu (rotating), Leeds Building Society (the organisation's first Agile; interim SM through a crisis programme), IMA-HOME (Adidas, MARS) · end-to-end feature ownership at Jadu |
-| **People**       | 2022  | 4     | Line management from day one at Utility Warehouse - no Head of Engineering in post; the title followed 14 months later · 6 direct reports at peak                                               |
+| **Community**    | 2008  | 19    | Founded the Serres Linux Users Group · FOSSCOMM 2012, a 350-person national conference · UNESCO e-culture · GDG Leeds revival                                                                   |
+| **Delivery**     | 2017  | 10    | Scrum Master at Jadu (rotating), Leeds Building Society (the organisation's first Agile; interim SM through a crisis programme), IMA-HOME (Adidas, MARS) · end-to-end feature ownership at Jadu |
+| **People**       | 2022  | 5     | Line management from day one at Utility Warehouse - no Head of Engineering in post; the title followed 14 months later · 6 direct reports at peak                                               |
 | **Multi-team**   | 2024-25  | 1     | 3 teams, 3 backlogs · 8 technical reports, including a Design Systems Lead and a Staff Engineer on dotted line                                                                                  |
 
-**<span class="stat">20+</span> years in technology. <span class="stat">9</span> years in leadership, <span class="stat">4</span> of them line-managing engineers.** The engineering gave me the credibility. The people work gave me the purpose.
+**<span class="stat">22</span> years in technology. <span class="stat">10</span> years in leadership, <span class="stat">5</span> of them line-managing engineers.** The engineering gave me the credibility. The people work gave me the purpose.
 
 <p class="pull-quote">The promotion to Engineering Manager didn't change what I did - it formalised what I'd always been doing.</p>
 

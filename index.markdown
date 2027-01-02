@@ -23,16 +23,16 @@ hide_title: true
 
 <div class="metrics-grid hero-metrics">
   <div class="metric-card">
-    <span class="metric-number">20+</span>
+    <span class="metric-number">{{ site.time | date: "%Y" | minus: 2005 }}</span>
     <span class="metric-label">Years in Technology<br><small style="font-size: 0.8em; opacity: 0.8;">Paid client work since 2005</small></span>
   </div>
   <div class="metric-card">
-    <span class="metric-number">9</span>
-    <span class="metric-label">Years in Leadership<br><small style="font-size: 0.8em; opacity: 0.8;">4 in direct line management</small></span>
+    <span class="metric-number">10</span>
+    <span class="metric-label">Years in Leadership<br><small style="font-size: 0.8em; opacity: 0.8;">5 in direct line management</small></span>
   </div>
   <div class="metric-card">
     <span class="metric-number">100%</span>
-    <span class="metric-label">Team Retention<br><small style="font-size: 0.8em; opacity: 0.8;">zero voluntary exits · 3 reorgs · 4 years</small></span>
+    <span class="metric-label">Team Retention<br><small style="font-size: 0.8em; opacity: 0.8;">zero voluntary exits · 3 reorgs · 5 years</small></span>
   </div>
 </div>
 
